@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - الصفحة غير موجودة | مروان (Maro)</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #050508;
+            --neon-blue: #00f3ff;
+            --neon-purple: #b100ff;
+            --text-main: #ffffff;
+            --text-muted: #a0a0a0;
+            --glass-bg: rgba(20, 20, 30, 0.55);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', 'Fira Code', sans-serif; }
+        body {
+            background: radial-gradient(circle at center, #101018 0%, var(--bg-dark) 100%);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+        .card {
+            max-width: 520px;
+            width: 100%;
+            background: var(--glass-bg);
+            border: 1px solid rgba(0, 243, 255, 0.3);
+            border-radius: 20px;
+            padding: 40px 28px;
+            box-shadow: 0 0 30px rgba(0, 243, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        .code {
+            font-family: 'Fira Code', sans-serif;
+            font-size: clamp(4rem, 12vw, 6rem);
+            font-weight: 900;
+            background: linear-gradient(to right, var(--neon-blue), var(--neon-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.1;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+        }
+        p {
+            color: var(--text-muted);
+            margin-bottom: 28px;
+            font-size: 1.05rem;
+        }
+        .home-btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 12px;
+            border: 2px solid var(--neon-blue);
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.1rem;
+            box-shadow: 0 0 18px rgba(0, 243, 255, 0.4);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .home-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 28px rgba(177, 0, 255, 0.6);
+            border-color: var(--neon-purple);
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="code" dir="ltr">404</div>
+        <h1>الصفحة دي مش موجودة</h1>
+        <p>الرابط اللي فتحته اتنقل أو مش متاح حالياً. تقدر ترجع للصفحة الرئيسية لموقع مروان (Maro).</p>
+        <a href="https://for-maro.vercel.app/" class="home-btn">الرجوع للصفحة الرئيسية</a>
+    </main>
+</body>
+</html>
